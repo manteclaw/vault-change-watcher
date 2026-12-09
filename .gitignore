@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+.state/
+.vault/
+*.enc
+__pycache__/
+*.pyc
